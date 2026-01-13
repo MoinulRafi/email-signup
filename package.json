@@ -1,0 +1,17 @@
+{
+  "name": "newsletter_2.0",
+  "version": "1.0.0",
+  "description": "NewsLetter",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+  "author": "Rafi",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
